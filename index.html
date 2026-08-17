@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>【検証用】不動産査定テストLP</title>
+
+<!-- ▼GTMベースコード（head用）ここから ------------------------------ -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PLACEHOLDER');</script>
+<!-- ▲GTMベースコード（head用）ここまで ------------------------------ -->
+
+<style>
+  body { font-family: "Meiryo", sans-serif; margin: 0; background: #f5f7fa; }
+  .wrap { max-width: 480px; margin: 0 auto; padding: 32px 20px; }
+  .banner { background: #ffe8e8; border: 2px solid #d33; color: #a00; border-radius: 8px;
+            padding: 12px 14px; font-size: 13px; font-weight: bold; line-height: 1.6; margin-bottom: 20px; }
+  .card { background: #fff; border-radius: 12px; padding: 32px 24px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  h1 { font-size: 22px; color: #1e2761; line-height: 1.5; }
+  p { color: #444; line-height: 1.7; }
+  .btn { display: block; width: 100%; padding: 16px; margin-top: 24px; background: #ff6b35;
+         color: #fff; font-size: 18px; font-weight: bold; text-align: center;
+         border: none; border-radius: 8px; cursor: pointer; text-decoration: none; box-sizing: border-box; }
+  .note { font-size: 11px; color: #999; margin-top: 16px; }
+</style>
+</head>
+<body>
+
+<!-- ▼GTMベースコード（body用）ここから ------------------------------ -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PLACEHOLDER"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- ▲GTMベースコード（body用）ここまで ------------------------------ -->
+
+<div class="wrap">
+  <div class="banner">
+    ⚠️ このページはX広告のコンバージョンAPI（CAPI）計測を検証するための<br>
+    テスト用ページです。実在のサービスではなく、査定の申込は一切受け付けていません。
+  </div>
+  <div class="card">
+    <h1>あなたの家、今いくら？<br>60秒でわかる無料査定（テスト）</h1>
+    <p>住所を入力するだけで、複数社の査定額を比較できます。※これはCAPI検証用の架空ページです。</p>
+    <a class="btn" id="cta" href="thanks.html">無料で査定を依頼する</a>
+    <p class="note">CAPIテスト用LP／実在のサービスではありません</p>
+  </div>
+</div>
+
+<script>
+  // URLのクエリ（twclid等）をthanksページへ引き継ぐ
+  (function () {
+    var q = window.location.search;
+    if (q) {
+      var a = document.getElementById("cta");
+      a.href = "thanks.html" + q;
+    }
+  })();
+</script>
+</body>
+</html>
